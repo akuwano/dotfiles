@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:56:02+00:00",
+  "generated_at": "2026-12-01T08:28:37+00:00",
   "source_url": "https://www.databricks.com/dataaisummit/agenda",
   "session_count": 805,
   "sessions": [
@@ -5456,25 +5456,6 @@
       "title": "Data Interoperability with Unity Catalog",
       "speakers": [
         {
-          "name": "Fabricio Mattos",
-          "role": "Instructor",
-          "company": "Databricks"
-        }
-      ],
-      "type": "Paid Training",
-      "track": "Paid Training",
-      "industry": [],
-      "category": [],
-      "level": null,
-      "areas": [],
-      "duration_min": "240",
-      "url": "https://www.databricks.com/session/data-interoperability-unity-catalog-0",
-      "body": "This hands-on course explores how to achieve seamless data interoperability between systems using Databricks Unity Catalog as a unified governance layer, using both Delta and Iceberg open table formats. Participants will learn to implement, manage and optimize a data environment where tables can be accessed by both Delta and Iceberg clients, enabling cross platform analytics and eliminating data silos. Prerequisites Basic understanding of Lakehouse and Medallion architecture Familiarity with Unity Catalog fundamentals for governance Familiarity with designing or developing ETL pipelines using…"
-    },
-    {
-      "title": "Data Interoperability with Unity Catalog",
-      "speakers": [
-        {
           "name": "Bo Zhang",
           "role": "Sr Staff Technical Instructor",
           "company": "Databricks"
@@ -5489,6 +5470,25 @@
       "duration_min": "240",
       "url": "https://www.databricks.com/session/data-interoperability-unity-catalog",
       "body": "This hands-on course explores how to achieve seamless data interoperability between systems using Databricks Unity Catalog as a unified governance layer, using both Delta and Iceberg open table formats. Participants will learn to implement, manage and optimize a data environment where tables can be accessed by both Delta and Iceberg clients, enabling cross platform analytics and eliminating data silos. Note: Hands-on training courses will be updated to reflect the newest product and feature announcements from Data + AI Summit in June 2026. Prerequisites Basic understanding of Lakehouse and…"
+    },
+    {
+      "title": "Data Interoperability with Unity Catalog",
+      "speakers": [
+        {
+          "name": "Fabricio Mattos",
+          "role": "Instructor",
+          "company": "Databricks"
+        }
+      ],
+      "type": "Paid Training",
+      "track": "Paid Training",
+      "industry": [],
+      "category": [],
+      "level": null,
+      "areas": [],
+      "duration_min": "240",
+      "url": "https://www.databricks.com/session/data-interoperability-unity-catalog-0",
+      "body": "This hands-on course explores how to achieve seamless data interoperability between systems using Databricks Unity Catalog as a unified governance layer, using both Delta and Iceberg open table formats. Participants will learn to implement, manage and optimize a data environment where tables can be accessed by both Delta and Iceberg clients, enabling cross platform analytics and eliminating data silos. Prerequisites Basic understanding of Lakehouse and Medallion architecture Familiarity with Unity Catalog fundamentals for governance Familiarity with designing or developing ETL pipelines using…"
     },
     {
       "title": "Data Privacy at Databricks",
@@ -9303,21 +9303,6 @@
     },
     {
       "title": "Get started with Lakebase",
-      "speakers": [],
-      "type": "Virtual",
-      "track": null,
-      "industry": [],
-      "category": [
-        "Lakebase"
-      ],
-      "level": null,
-      "areas": [],
-      "duration_min": "0",
-      "url": "https://www.databricks.com/session/get-started-lakebase-0",
-      "body": "In this course, you'll explore Databricks Lakebase, a fully managed PostgreSQL service built into the Databricks Data Intelligence Platform that brings operational (OLTP) and analytical (OLAP) workloads closer together. You'll start with how transactional and analytical systems differ in performance, storage, and use cases, and the challenges of maintaining them separately, including data movement, latency, and added complexity. From there, you'll see how Lakebase addresses these challenges with a fully managed PostgreSQL operational database that integrates directly with the Lakehouse, so…"
-    },
-    {
-      "title": "Get started with Lakebase",
       "speakers": [
         {
           "name": "Koji Kawamura",
@@ -9334,6 +9319,21 @@
       "duration_min": "90",
       "url": "https://www.databricks.com/session/get-started-lakebase",
       "body": "This course introduces Databricks Lakebase, a fully managed PostgreSQL service built into the Databricks Data Intelligence Platform that brings operational (OLTP) and analytical (OLAP) workloads closer together. The course begins with a conceptual lecture that compares OLTP and OLAP systems, explaining their different performance characteristics, storage models, and typical use cases. You will also explore the challenges organizations face when maintaining separate transactional databases and analytical platforms, including data movement, latency, and architectural complexity. You will then…"
+    },
+    {
+      "title": "Get started with Lakebase",
+      "speakers": [],
+      "type": "Virtual",
+      "track": null,
+      "industry": [],
+      "category": [
+        "Lakebase"
+      ],
+      "level": null,
+      "areas": [],
+      "duration_min": "0",
+      "url": "https://www.databricks.com/session/get-started-lakebase-0",
+      "body": "In this course, you'll explore Databricks Lakebase, a fully managed PostgreSQL service built into the Databricks Data Intelligence Platform that brings operational (OLTP) and analytical (OLAP) workloads closer together. You'll start with how transactional and analytical systems differ in performance, storage, and use cases, and the challenges of maintaining them separately, including data movement, latency, and added complexity. From there, you'll see how Lakebase addresses these challenges with a fully managed PostgreSQL operational database that integrates directly with the Lakehouse, so…"
     },
     {
       "title": "Getting started with AI Governance on Databricks",
@@ -11122,25 +11122,6 @@
       "title": "Implementing Data Governance with Unity Catalog",
       "speakers": [
         {
-          "name": "Fabricio Mattos",
-          "role": "Instructor",
-          "company": "Databricks"
-        }
-      ],
-      "type": "Paid Training",
-      "track": "Paid Training",
-      "industry": [],
-      "category": [],
-      "level": null,
-      "areas": [],
-      "duration_min": "240",
-      "url": "https://www.databricks.com/session/implementing-data-governance-unity-catalog-0",
-      "body": "This hands-on course provides a comprehensive foundation for managing governed data environments using Unity Catalog. It is designed for data engineers, platform administrators, and analytics engineers responsible for organizing, securing, and operationalizing data at scale across modern Lakehouse architectures.The course begins with an overview of Unity Catalog’s role within a cloud deployment, including how it integrates with account-level architecture and administrative responsibilities. You will explore how metastores are created and configured, how workspaces are attached, and how…"
-    },
-    {
-      "title": "Implementing Data Governance with Unity Catalog",
-      "speakers": [
-        {
           "name": "David LeBlanc",
           "role": "Staff Technical Curriculum Developer",
           "company": "Databricks"
@@ -11155,6 +11136,25 @@
       "duration_min": "240",
       "url": "https://www.databricks.com/session/implementing-data-governance-unity-catalog",
       "body": "This hands-on course equips learners with the skills to design, implement, and manage catalog structures and large-scale data organization using Unity Catalog in Databricks. Participants will learn to configure secure and scalable storage integrations, as well as implement access controls and isolation strategies for effective data governance. Note: Hands-on training courses will be updated to reflect the newest product and feature announcements from Data + AI Summit in June 2026. Prerequisites Familiarity with the Databricks Data Intelligence Platform, including workspaces and notebooks…"
+    },
+    {
+      "title": "Implementing Data Governance with Unity Catalog",
+      "speakers": [
+        {
+          "name": "Fabricio Mattos",
+          "role": "Instructor",
+          "company": "Databricks"
+        }
+      ],
+      "type": "Paid Training",
+      "track": "Paid Training",
+      "industry": [],
+      "category": [],
+      "level": null,
+      "areas": [],
+      "duration_min": "240",
+      "url": "https://www.databricks.com/session/implementing-data-governance-unity-catalog-0",
+      "body": "This hands-on course provides a comprehensive foundation for managing governed data environments using Unity Catalog. It is designed for data engineers, platform administrators, and analytics engineers responsible for organizing, securing, and operationalizing data at scale across modern Lakehouse architectures.The course begins with an overview of Unity Catalog’s role within a cloud deployment, including how it integrates with account-level architecture and administrative responsibilities. You will explore how metastores are created and configured, how workspaces are attached, and how…"
     },
     {
       "title": "Industry Forum Networking Reception",
@@ -12663,19 +12663,16 @@
         "Transportation"
       ],
       "category": [
-        "AI/BI",
-        "Databricks Agents",
-        "Lakebase"
+        "Databricks Apps",
+        "Databricks Agents"
       ],
       "level": "Intermediate",
       "areas": [
-        "AI Agents",
-        "Streaming pipelines",
-        "Industry Experience"
+        "AI Agents"
       ],
       "duration_min": "20",
-      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software-0",
-      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions. Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
+      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software",
+      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions.Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
     },
     {
       "title": "Meet Bricksy - The Hyper-Personalized, Privacy-First AI Copilot for the Software-Defined Vehicle",
@@ -12692,16 +12689,19 @@
         "Transportation"
       ],
       "category": [
-        "Databricks Apps",
-        "Databricks Agents"
+        "AI/BI",
+        "Databricks Agents",
+        "Lakebase"
       ],
       "level": "Intermediate",
       "areas": [
-        "AI Agents"
+        "AI Agents",
+        "Streaming pipelines",
+        "Industry Experience"
       ],
       "duration_min": "20",
-      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software",
-      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions.Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
+      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software-0",
+      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions. Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
     },
     {
       "title": "Merchandising Intelligence That Merchants Trust: Albertsons' Structure-First AI for Smarter Promotions",
