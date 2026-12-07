@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:57:22+00:00",
+  "generated_at": "2026-12-07T00:03:11+00:00",
   "source_url": "https://www.databricks.com/dataaisummit/agenda",
   "session_count": 805,
   "sessions": [
@@ -12663,19 +12663,16 @@
         "Transportation"
       ],
       "category": [
-        "AI/BI",
-        "Databricks Agents",
-        "Lakebase"
+        "Databricks Apps",
+        "Databricks Agents"
       ],
       "level": "Intermediate",
       "areas": [
-        "AI Agents",
-        "Streaming pipelines",
-        "Industry Experience"
+        "AI Agents"
       ],
       "duration_min": "20",
-      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software-0",
-      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions. Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
+      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software",
+      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions.Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
     },
     {
       "title": "Meet Bricksy - The Hyper-Personalized, Privacy-First AI Copilot for the Software-Defined Vehicle",
@@ -12692,16 +12689,19 @@
         "Transportation"
       ],
       "category": [
-        "Databricks Apps",
-        "Databricks Agents"
+        "AI/BI",
+        "Databricks Agents",
+        "Lakebase"
       ],
       "level": "Intermediate",
       "areas": [
-        "AI Agents"
+        "AI Agents",
+        "Streaming pipelines",
+        "Industry Experience"
       ],
       "duration_min": "20",
-      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software",
-      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions.Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
+      "url": "https://www.databricks.com/session/meet-bricksy-hyper-personalized-privacy-first-ai-copilot-software-0",
+      "body": "As automotive industry pivots to the Software-Defined Vehicle (SDV), the challenge has shifted from collecting data to interacting with it in real-time. Drivers demand a seamless, personalized experience, while OEMs demand data sovereignty and low-latency interventions. Bricksy, a next-gen AI agent powered entirely by Databricks is an android app. We'll demonstrate a unified architecture for building voice-enabled driver companion that thinks, remembers, and protects having:1. Real-Time Nervous System: Vehicle telemetry (Engine Temp, TPMS) streams directly into Unity Catalog via Zerobus,…"
     },
     {
       "title": "Merchandising Intelligence That Merchants Trust: Albertsons' Structure-First AI for Smarter Promotions",
